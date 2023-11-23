@@ -4,7 +4,7 @@ Before starting, make sure you have read/followed the [main branch README](https
 
 Tutorials:
 1. [Creating a basic widget](./Tutorial-1:-Create-a-widget)
-2. Adding a file-browser to the IDE
+2. Adding a file-navigator to the IDE
 3. Using the Tree Editor
 4. Using JSON Forms
 5. Making use of 3rd party React modules
