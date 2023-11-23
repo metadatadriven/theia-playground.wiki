@@ -19,3 +19,5 @@ In this tutorial you will:
 # Branches
 
 See branch [experiment/add-basic-widget](/metadatadriven/theia-playground/tree/experiment/add-basic-widget)
+
+Steps 4,5 and 6 above are indicated in the commit history
