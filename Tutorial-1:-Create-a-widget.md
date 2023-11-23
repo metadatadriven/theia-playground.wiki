@@ -14,6 +14,7 @@ In this tutorial you will:
 - Use the [Coffee Editor](https://github.com/eclipse-emfcloud/coffee-editor) source code as a guide
 - See how the [coffee-welcome-page](https://github.com/eclipse-emfcloud/coffee-editor/tree/master/client/coffee-welcome-page) works
 - The [API Documentation](https://eclipse-theia.github.io/theia/docs/next/index.html) is a good reference when trying to understand Theia code - use the 'search' function!
+- See React documentation on [Adding Images, Fonts and Files](https://create-react-app.dev/docs/adding-images-fonts-and-files/) to a javascript module
 
 # Branches
 
