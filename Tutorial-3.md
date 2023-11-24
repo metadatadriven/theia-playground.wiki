@@ -12,6 +12,8 @@ We are going to use the `@eclipse-emfcloud/theia-tree-editor` which can be insta
 2. Use the generator to `--standalone` install the TreeEditor
 3. Run Theia; open a workspace; Open tree-editor using the `Tree Editor > New Example File` menu
 4. Follow the [How to build a tree editor](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/) plog post and modify the tree-editor
+5. ..create a new 'definitions' in the cofeeSchema in `tree-schema.ts` and add it to the CoffeeModel in `tree-model.ts`
+6. ..configure the layout
 
 # Branches
 
