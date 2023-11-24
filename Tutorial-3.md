@@ -10,6 +10,8 @@ We are going to use the `@eclipse-emfcloud/theia-tree-editor` which can be insta
 
 1. Start with a new Theia install, or checkout the main branch of this repository
 2. Use the generator to `--standalone` install the TreeEditor
+3. Run Theia; open a workspace; Open tree-editor using the `Tree Editor > New Example File` menu
+4. Follow the [How to build a tree editor](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/) plog post and modify the tree-editor
 
 # Branches
 
@@ -18,6 +20,7 @@ We are going to use the `@eclipse-emfcloud/theia-tree-editor` which can be insta
 # Top-tips
 
 - At time of writing there is a [bug](https://github.com/eclipse-theia/generator-theia-extension/issues/181) in the Yeaoman theia-extension generator that has a [workaround](https://github.com/eclipse-theia/generator-theia-extension/issues/181#issuecomment-1824125811)
+- The tree-editor is based on (JSON Forms](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/). It is worth reading the docs and understanding the Schema and UI Schema for the [examples](https://jsonforms.io/examples/basic)
 
 # Documentation
 
