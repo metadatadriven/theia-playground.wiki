@@ -17,3 +17,6 @@ In this presentation, I am going to demonstrate, how to turn a Langium Language 
 - [TheiaCon 2023 presentation](https://www.youtube.com/watch?v=MktROv0bdwk&list=PLy7t4z5SYNaQ0cajexl1uZhiZwiD93v9g) (20min) 
 - [GitHub repo](https://github.com/Crystal-Modeling/tasklist-theia-glsp/tree/demo/TheiaCon-23) of code in the demo
 
+# React Grid/Table editor components
+
+- [jsgrids.statico.io](https://jsgrids.statico.io/) contains a searchable list of components
