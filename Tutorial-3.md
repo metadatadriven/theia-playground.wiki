@@ -14,6 +14,7 @@ We are going to use the `@eclipse-emfcloud/theia-tree-editor` which can be insta
 4. Follow the [How to build a tree editor](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/) blog post and modify the tree-editor
 5. ..create a new 'definitions' in the cofeeSchema in `tree-schema.ts` and add it to the CoffeeModel in `tree-model.ts`
 6. ..configure the layout of myComponent (create myComponentView in `tree-schema.ts`). ALSO need to add it to the `getUiSchemaForNode` function in `tree-model-service.ts` which is not mentioned in the [How to build a tree editor](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/) blog post
+7. Note that the tree-editor is activated (opened) with a `.tree` file extension because the fronted-module binds the TreeContribution to OpenHandler, and the TreeContribution has a `canHandle` method defined that checks for the '.tree' extension (note [priority must be >100](https://community.theia-ide.org/t/how-to-default-to-given-openhandler/1523) if there is a built-in opener)
 
 # Branches
 
