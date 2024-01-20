@@ -4,7 +4,19 @@
 
 In this branch we are going to explore how to incorporate Languim into Theia, and how to create a simple grammar and use it.
 
-## Prerequisite
+# Prerequisite: Model Hub
 
 Before getting into Langium, we need to understand the [EMF.Cloud Model Hub](https://eclipse.dev/emfcloud/documentation/modelhub/)
 
+```mermaid
+classDiagram
+Application *-- ModelHub : context
+```
+
+A model hub context can be a constant string, or a dynamic value that take the current editor into account (e.g. folde path, app ID, etc.)
+
+# Model Hub Steps
+
+1. Fork or Branch off [main](https://github.com/metadatadriven/theia-playground/tree/main).
+2. NOTE that this branch [experiment/model-hub](https://github.com/metadatadriven/theia-playground/tree/experiment/model-hub) is where this tutorial code is
+3. 
