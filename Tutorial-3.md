@@ -57,3 +57,6 @@ The tree-editor generator will create the following folder structure:
 
 - [How to build a tree editor in Eclipse Theia](https://eclipsesource.com/blogs/2021/02/03/how-to-build-a-tree-editor-in-eclipse-theia/) Blog article (10min read)
 - [theia-tree-editor](https://github.com/eclipse-emfcloud/theia-tree-editor/blob/master/theia-tree-editor/DOCUMENTATION.MD) GitHub repo technical documentation
+
+# Adapt the tree editor
+
