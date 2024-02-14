@@ -11,6 +11,8 @@ We are going to use the `@eclipse-emfcloud/theia-tree-editor` which can be insta
 1. Start with a new Theia install, or checkout the main branch of this repository
 2. Use the generator to `--standalone` install the TreeEditor (NOTE the without the standalone option the generator will try to install Theia which we dont want.. we only want the tree editor added)
 ```
+# NOTE if following fails then see issue 181
+# https://github.com/eclipse-theia/generator-theia-extension/issues/181
 $ yo theia-extension --standalone
 ```
 3. Run Theia; open a workspace; Open tree-editor using the `Tree Editor > New Example File` menu
